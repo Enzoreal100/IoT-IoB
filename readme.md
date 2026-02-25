@@ -1,7 +1,3 @@
-Aqui está uma proposta completa e estruturada de `README.md` que você pode adicionar ao seu repositório. Ele resume exatamente o que foi abordado na sua aula, explicando a integração entre a visão computacional e o hardware.
-
----
-
 # Controle de LED via Visão Computacional (MediaPipe + Arduino)
 
 Este projeto integra Visão Computacional e Eletrônica básica. Utilizando uma webcam, o sistema rastreia os movimentos da mão e envia comandos via porta serial para um Arduino, que liga ou desliga um LED dependendo da posição do seu dedo indicador na tela.
@@ -82,7 +78,3 @@ python get_cv_point.py
 
 4. Uma janela de vídeo se abrirá. Levante a mão em frente à câmera: ao mover o dedo indicador para a parte superior da tela, o LED físico vai acender. Ao baixar o dedo, ele vai apagar.
 5. Para encerrar o programa com segurança, aperte a tecla `q` com a janela de vídeo selecionada.
-
----
-
-Gostaria que eu gerasse comentários explicativos dentro do próprio código Python para você deixar salvo como material de estudo também?
