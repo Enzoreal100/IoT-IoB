@@ -1,0 +1,13 @@
+Libere o uso da CAM no PC: 
+	net start audiosrv
+
+Executar o projeto no Pycharm.
+
+Clique em:
+New project
+	abra a pasta Projeto
+	Selecione a versãdo Python: 3.10.11
+
+
+Instalar as bibliotecas (pip):
+python -m pip install opencv-python mediapipe
